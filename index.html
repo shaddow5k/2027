@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#080d1a" />
   <title>З Новим 2027 роком ✨ Happy New Year 2027</title>
-  <meta name="description" content="Тепле новорічне привітання на 2027 рік від Слави (shaddow5k) • Warm New Year 2027 wishes • Тёплое поздравление с 2027 годом" />
+  <meta name="description" content="Тепле новорічне привітання на 2027 рік • Warm New Year 2027 wishes • Тёплое поздравление с 2027 годом" />
   <meta property="og:title" content="✨ 2027 — Warm Wishes • Тепле привітання" />
-  <meta property="og:description" content="A little light, warmth, and a sky lantern for 2027 — from Slava (shaddow5k) ✨" />
+  <meta property="og:description" content="A little light, warmth, and a sky lantern for 2027 ✨ • Трохи світла й тепла на 2027 рік" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://shaddow5k.github.io/2027/" />
   <meta property="og:image" content="https://shaddow5k.github.io/2027/og-2027.jpg" />
@@ -16,7 +16,7 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="✨ 2027 — Warm Wishes • Тепле привітання" />
-  <meta name="twitter:description" content="A little light, warmth, and a sky lantern for 2027 — from Slava (shaddow5k) ✨" />
+  <meta name="twitter:description" content="A little light, warmth, and a sky lantern for 2027 ✨ • Трохи світла й тепла на 2027 рік" />
   <meta name="twitter:image" content="https://shaddow5k.github.io/2027/og-2027.jpg" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230b1224'/><path d='M32 10 L36.5 27.5 L54 32 L36.5 36.5 L32 54 L27.5 36.5 L10 32 L27.5 27.5 Z' fill='%23f3d59b'/></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1298,9 +1298,151 @@
       };
 
       // ============================================================
+      // 1B. DEDICATED FAMILY MODES (?for=mom | ?for=dad | ?for=parents)
+      // ============================================================
+      const FAMILY_WISHES = {
+        uk: [
+          'Нехай у 2027-му здоров’я буде міцним, а самопочуття — легким і бадьорим кожного дня.',
+          'Хай цього року буде набагато більше тихих, спокійних вечорів без поспіху й турбот.',
+          'Нехай кожна добра новина в 2027-му гріє серце й додає впевненості, що все буде добре.',
+          'Хай у домі завжди пахне затишком, свіжим чаєм чи кавою, і завжди знаходиться привід усміхнутися.',
+          'Нехай сил вистачає на все задумане — і обов’язково залишається час просто відпочити для душі.',
+          'Хай 2027-й подарує багато теплих сімейних зустрічей, довгих розмов і живих обіймів.',
+          'Усе добро й турбота, які зігрівають нашу родину, хай повертаються в 2027-му сторицею.',
+          'Нехай у новому році на серці буде світло й спокійно, а поруч завжди відчувається наша любов.'
+        ],
+        en: [
+          'May your health stay strong in 2027, bringing light and energetic days all year long.',
+          'May this year bring many more calm, cozy evenings free from rush and worries.',
+          'May every piece of good news in 2027 warm your heart and remind you that everything will be alright.',
+          'May home always feel cozy with warm tea or coffee and plenty of reasons for a genuine smile.',
+          'May you have energy for everything you plan — and plenty of quiet time just to rest and enjoy life.',
+          'May 2027 bring many warm family gatherings, long talks, and real hugs.',
+          'May all the kindness and care that warm our family return tenfold in 2027.',
+          'May the new year fill your heart with light and peace, surrounded always by our love.'
+        ],
+        ru: [
+          'Пусть в 2027-м здоровье будет крепким, а самочувствие — лёгким и бодрым каждый день.',
+          'Пусть в этом году будет намного больше тихих, спокойных вечеров без спешки и забот.',
+          'Пусть каждая добрая новость в 2027-м греет сердце и дарит уверенность, что всё будет хорошо.',
+          'Пусть в доме всегда пахнет уютом, свежим чаем или кофе, и всегда находится повод для искренней улыбки.',
+          'Пусть сил хватает на всё задуманное — и обязательно остаётся время просто отдохнуть для души.',
+          'Пусть 2027-й подарит много тёплых семейных встреч, долгих разговоров и живых объятий.',
+          'Всё добро и забота, которые согревают нашу семью, пусть возвращаются в 2027-м сторицей.',
+          'Пусть в новом году на сердце будет светло и спокойно, а рядом всегда чувствуется наша любовь.'
+        ]
+      };
+
+      const FAMILY_MODES = {
+        mom: {
+          uk: {
+            coverTitle: 'Мамо, тобі найтепліше привітання',
+            coverSub: 'Зупинись на хвилинку — усередині трохи тепла, любові й щирих слів на 2027 рік.',
+            heading: 'Мамо, з Новим 2027 роком!',
+            p1: 'Дякую тобі за твоє безмежне тепло, турботу й за те, що з тобою завжди відчувається дім — хоч би скільки справ чи кілометрів було навколо.',
+            p2: 'Нехай 2027-й принесе тобі міцне здоров’я, спокій на серці й якнайменше приводів хвилюватися. Хай у кожному дні буде більше відпочинку, затишку й щирих усмішок.',
+            p3: 'Бережи себе — твоя любов і твоє світло для мене безцінні.',
+            signatureDefault: 'З любов’ю, твій Славчік ✨'
+          },
+          en: {
+            coverTitle: 'Mom, the warmest wish for you',
+            coverSub: 'Pause for a gentle moment — inside is a little warmth, love, and heartfelt words for 2027.',
+            heading: 'Happy New Year 2027, Mom!',
+            p1: 'Thank you for your endless warmth, care, and for always making home feel close — no matter how busy life gets.',
+            p2: 'May 2027 bring you strong health, peace of heart, and far fewer reasons to worry. May every day hold more rest, coziness, and genuine smiles.',
+            p3: 'Take good care of yourself — your love and your light mean the world to me.',
+            signatureDefault: 'With love, your Slavchik ✨'
+          },
+          ru: {
+            coverTitle: 'Мама, тебе самое тёплое поздравление',
+            coverSub: 'Остановись на минутку — внутри немного тепла, любви и искренних слов на 2027 год.',
+            heading: 'Мама, с Новым 2027 годом!',
+            p1: 'Спасибо тебе за твоё бесконечное тепло, заботу и за то, что с тобой всегда чувствуется дом — сколько бы дел и расстояний ни было вокруг.',
+            p2: 'Пусть 2027-й принесёт тебе крепкое здоровье, спокойствие на сердце и как можно меньше поводов волноваться. Пусть в каждом дне будет больше отдыха, уюта и искренних улыбок.',
+            p3: 'Береги себя — твоя любовь и твой свет для меня бесценны.',
+            signatureDefault: 'С любовью, твой Славчик ✨'
+          }
+        },
+        dad: {
+          uk: {
+            coverTitle: 'Тату, тобі тепле привітання',
+            coverSub: 'Зупинись на хвилинку — усередині щирі слова, вдячність і трохи світла на 2027 рік.',
+            heading: 'Тату, з Новим 2027 роком!',
+            p1: 'Дякую тобі за підтримку, за силу, на яку завжди можна опертися, і за все, чому ти мене навчив — словами й власним прикладом.',
+            p2: 'Нехай 2027-й подарує тобі міцне здоров’я, запас сил, спокійні й надійні дні без зайвих тривог. Хай у справах усе складається легко, а вдома завжди чекає затишок і тепло.',
+            p3: 'Бережи себе — я дуже тебе ціную й люблю.',
+            signatureDefault: 'З любов’ю та повагою, твій Славік ✨'
+          },
+          en: {
+            coverTitle: 'Dad, a warm wish for you',
+            coverSub: 'Pause for a moment — inside are sincere words, gratitude, and warm wishes for 2027.',
+            heading: 'Happy New Year 2027, Dad!',
+            p1: 'Thank you for your support, for the steady strength I can always lean on, and for everything you have taught me — both by words and by example.',
+            p2: 'May 2027 bring you strong health, steady energy, and calm, reliable days without unnecessary worries. May everything go smoothly, and may home always greet you with warmth.',
+            p3: 'Take good care of yourself — I appreciate and love you deeply.',
+            signatureDefault: 'With love and gratitude, your Slavik ✨'
+          },
+          ru: {
+            coverTitle: 'Папа, тебе тёплое поздравление',
+            coverSub: 'Остановись на минутку — внутри искренние слова, благодарность и немного света на 2027 год.',
+            heading: 'Папа, с Новым 2027 годом!',
+            p1: 'Спасибо тебе за поддержку, за опору, на которую всегда можно положиться, и за всё, чему ты меня научил — и словами, и собственным примером.',
+            p2: 'Пусть 2027-й подарит тебе крепкое здоровье, запас сил, спокойные и надёжные дни без лишних тревог. Пусть в делах всё складывается легко, а дома всегда ждёт уют и тепло.',
+            p3: 'Береги себя — я очень тебя ценю и люблю.',
+            signatureDefault: 'С любовью и уважением, твой Славик ✨'
+          }
+        },
+        parents: {
+          uk: {
+            coverTitle: 'Мамо й тату, вам тепле привітання',
+            coverSub: 'Зупиніться на хвилинку — усередині трохи світла, вдячності й найтепліших слів на 2027 рік.',
+            heading: 'Мамо й тату, з Новим 2027 роком!',
+            p1: 'Дякую вам за ваше тепло, любов, підтримку й за дім, у якому завжди спокійно на душі — хоч би що відбувалося навколо.',
+            p2: 'Нехай 2027-й принесе вам міцне здоров’я, сили, світлі й тихі дні без зайвих хвилювань. Хай у новому році буде більше радості, затишних вечорів і наших теплих зустрічей разом.',
+            p3: 'Бережіть себе й одне одного — я вас дуже люблю.',
+            signatureDefault: 'З любов’ю, ваш Славік ✨',
+            lanternPlaceholder: 'Загадайте бажання на 2027…',
+            lanternPrivacy: 'Ваше бажання нікуди не зберігається — воно просто злетить ліхтариком у небо.',
+            lanternSent: 'Ваш ліхтарик полетів до зірок — хай усе задумане здійсниться ✨',
+            skyHint: 'Торкніться нічного неба, щоб запалити салют ✨'
+          },
+          en: {
+            coverTitle: 'Mom & Dad, a warm wish for you',
+            coverSub: 'Pause for a moment — inside is a little light, gratitude, and the warmest words for 2027.',
+            heading: 'Happy New Year 2027, Mom & Dad!',
+            p1: 'Thank you both for your warmth, love, support, and for the home where the heart always feels at peace — no matter what is happening around.',
+            p2: 'May 2027 bring you both strong health, energy, and bright, peaceful days without unnecessary worries. May this year hold more joy, cozy evenings, and warm moments together.',
+            p3: 'Take good care of yourselves and each other — I love you both so much.',
+            signatureDefault: 'With love, your Slavik ✨'
+          },
+          ru: {
+            coverTitle: 'Мама и папа, вам тёплое поздравление',
+            coverSub: 'Остановитесь на минутку — внутри немного света, благодарности и самых тёплых слов на 2027 год.',
+            heading: 'Мама и папа, с Новым 2027 годом!',
+            p1: 'Спасибо вам за ваше тепло, любовь, поддержку и за дом, в котором всегда спокойно на душе — что бы ни происходило вокруг.',
+            p2: 'Пусть 2027-й принесёт вам крепкое здоровье, силы, светлые и тихие дни без лишних волнений. Пусть в новом году будет больше радости, уютных вечеров и наших тёплых встреч вместе.',
+            p3: 'Берегите себя и друг друга — я вас очень люблю.',
+            signatureDefault: 'С любовью, ваш Славик ✨',
+            lanternPlaceholder: 'Загадайте желание на 2027…',
+            lanternPrivacy: 'Ваше желание никуда не сохраняется — оно просто улетит тёплым фонариком в небо.',
+            lanternSent: 'Ваш фонарик полетел к звёздам — пусть всё задуманное сбудется ✨',
+            skyHint: 'Коснитесь ночного неба, чтобы зажечь салют ✨'
+          }
+        }
+      };
+
+      // ============================================================
       // 2. AUTO-LANGUAGE DETECTION & URL PARAMS
       // ============================================================
       const params = new URLSearchParams(window.location.search);
+
+      function detectMode() {
+        const raw = (params.get('for') || params.get('mode') || '').trim().toLowerCase();
+        if (raw === 'mom' || raw === 'mama' || raw === 'mother') return 'mom';
+        if (raw === 'dad' || raw === 'papa' || raw === 'tato' || raw === 'father') return 'dad';
+        if (raw === 'parents' || raw === 'family' || raw === 'batky') return 'parents';
+        return 'default';
+      }
 
       function normalizeLang(code) {
         if (!code) return null;
@@ -1332,6 +1474,7 @@
       }
 
       const state = {
+        mode: detectMode(),
         lang: detectInitialLang(),
         to: cleanName(params.get('name') || params.get('to') || ''),
         from: cleanName(params.get('from') || ''),
@@ -1342,6 +1485,16 @@
         lanternSentOnce: false,
         midnightCelebrated: false
       };
+
+      function getCopy() {
+        const base = I18N[state.lang] || I18N.en;
+        if (state.mode === 'default' || !FAMILY_MODES[state.mode]) {
+          return base;
+        }
+        const override = FAMILY_MODES[state.mode][state.lang] || FAMILY_MODES[state.mode].en;
+        const familyWishes = FAMILY_WISHES[state.lang] || FAMILY_WISHES.en;
+        return Object.assign({}, base, override, { wishes: familyWishes });
+      }
 
       // ============================================================
       // 3. SOFT CELESTA / MUSIC-BOX WEB AUDIO SYNTH
@@ -1462,7 +1615,8 @@
       const langButtons = Array.from(document.querySelectorAll('.lang-btn'));
 
       function renderTexts() {
-        const t = I18N[state.lang] || I18N.en;
+        const t = getCopy();
+        const isFamily = state.mode !== 'default';
         document.documentElement.lang = state.lang;
         document.title = t.pageTitle;
 
@@ -1496,6 +1650,7 @@
 
         $('skyHint').textContent = t.skyHint;
         $('personalizeBtnLabel').textContent = t.personalizeBtn;
+        $('personalizeBtn').style.display = isFamily ? 'none' : '';
 
         $('modalTitle').textContent = t.modalTitle;
         $('toLabel').textContent = t.toLabel;
@@ -1596,7 +1751,7 @@
 
       // Wish Deck
       function drawNextWishIndex() {
-        const count = I18N.uk.wishes.length;
+        const count = getCopy().wishes.length;
         if (state.wishDeck.length === 0) {
           state.wishDeck = Array.from({ length: count }, (_, i) => i);
           for (let i = state.wishDeck.length - 1; i > 0; i--) {
@@ -1622,7 +1777,7 @@
         const fy = height * (0.14 + Math.random() * 0.22);
         spawnFirework(fx, fy, true);
 
-        const t = I18N[state.lang] || I18N.en;
+        const t = getCopy();
         $('wishBtnLabel').textContent = t.wishBtnNext;
 
         if (wasShown) {
@@ -1652,7 +1807,7 @@
       });
 
       function releaseUserLantern() {
-        const t = I18N[state.lang] || I18N.en;
+        const t = getCopy();
         // Wish text stays purely local & disappears into the sky lantern
         lanternInput.value = '';
         state.lanternSentOnce = true;
